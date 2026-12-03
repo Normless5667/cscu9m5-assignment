@@ -1,0 +1,16 @@
+﻿特征,LR系数
+num__material_flexibility,0.4669
+num__structural_mass_ratio,0.0425
+num__recent_precipitation,0.4373
+num__infrastructure_age,0.2785
+num__surface_debris,0.6506
+num__vibration_exposure,0.0815
+num__asset_density,0.6064
+num__moisture_stress,0.0401
+cat__inspection_season_autumn,0.0253
+cat__inspection_season_spring,-0.5299
+cat__inspection_season_summer,1.1413
+cat__inspection_season_winter,-0.6367
+cat__inspection_window_afternoon,0.0343
+cat__inspection_window_morning,0.069
+cat__inspection_window_night,-0.1033
